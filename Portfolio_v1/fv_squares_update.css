@@ -1,0 +1,37 @@
+
+/* === FV: keep hero-gradient-animation on the container === */
+/* .your_css_selector_here retains its original animation rules;
+   we only add flex layout to arrange three squares horizontally. */
+
+.your_css_selector_here {
+  /* Keep existing background + animation settings */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2vw;                 /* space between squares */
+  width: 69vw;              /* desktop width */
+  height: 26vw;             /* desktop height (unchanged) */
+  margin: 0 auto;
+}
+
+.your_css_selector_here .fv__square {
+  aspect-ratio: 1 / 1;                             /* perfect square */
+  flex: 0 0 calc((69vw - 4vw) / 3);                /* three squares minus gaps */
+}
+
+/* color variations */
+.your_css_selector_here .square-emerald { background: #009B8E; } /* emerald blue */
+.your_css_selector_here .square-sky     { background: #87CEEB; } /* sky blue */
+.your_css_selector_here .square-light   { background: #90EE90; } /* light green */
+
+/* --- Mobile adjustments (below 768px) --- */
+@media screen and (max-width: 767px) {
+  .your_css_selector_here {
+    width: 80vw;
+    height: 85vw;           /* original mobile height */
+    gap: 3vw;
+  }
+  .your_css_selector_here .fv__square {
+    flex: 0 0 calc((80vw - 6vw) / 3);
+  }
+}
