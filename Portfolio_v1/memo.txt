@@ -1,0 +1,28 @@
+testfkf
+ARIZkask
+
+あるやうむでの仕事
+- Web3地方創生研究所のメディア立ち上げ
+- Voicy音声配信のNote記事作成自動化
+- 会社HP(Wordpress)の保守メンテナンス
+- 採用データのNotionBDへのデータ格納のAI判定
+- 
+
+
+DXC
+- 製薬業界の治験業務・安全性情報管理システム開発
+　　
+Linux/AWS/Azure/
+
+ChatGPT/Gemini/Claude/
+
+Notion/Dify/
+
+
+構成としては、
+
+あるやうむでの業務
+DXCでの業務
+Skill
+いま力を入れていること
+私について
